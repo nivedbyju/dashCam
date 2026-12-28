@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Video (restart recording to apply)" app:iconSpaceReserved="false">
+        <ListPreference android:key="camera_mode" android:title="Cameras" android:entries="@array/camera_mode_entries" android:entryValues="@array/camera_mode_values" android:defaultValue="both" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="resolution" android:title="Resolution" android:entries="@array/resolution_entries" android:entryValues="@array/resolution_values" android:defaultValue="FHD" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="fps" android:title="Frame rate" android:entries="@array/fps_entries" android:entryValues="@array/fps_values" android:defaultValue="30" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="bitrate" android:title="Video bitrate" android:entries="@array/bitrate_entries" android:entryValues="@array/bitrate_values" android:defaultValue="0" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat android:key="audio" android:title="Record audio (rear camera file)" android:defaultValue="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Storage and loop recording" app:iconSpaceReserved="false">
+        <ListPreference android:key="storage" android:title="Save to" android:entries="@array/storage_entries" android:entryValues="@array/storage_values" android:defaultValue="auto" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <Preference android:key="usb_folder" android:title="USB drive folder" android:summary="Not set" app:iconSpaceReserved="false" />
+        <ListPreference android:key="cap_gb" android:title="Storage limit" android:entries="@array/cap_entries" android:entryValues="@array/cap_values" android:defaultValue="20" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="segment_min" android:title="Clip length (each clip is saved as one file)" android:entries="@array/segment_entries" android:entryValues="@array/segment_values" android:defaultValue="3" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="after_clip" android:title="When a clip reaches its length" android:entries="@array/after_clip_entries" android:entryValues="@array/after_clip_values" android:defaultValue="continue" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Video overlay" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat android:key="overlay_time" android:title="Date and time" android:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat android:key="overlay_speed" android:title="Speed (GPS)" android:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat android:key="overlay_coords" android:title="GPS coordinates" android:defaultValue="false" app:iconSpaceReserved="false" />
+        <ListPreference android:key="speed_unit" android:title="Speed unit" android:entries="@array/unit_entries" android:entryValues="@array/unit_values" android:defaultValue="kmh" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <EditTextPreference android:key="overlay_text" android:title="Custom text (e.g. plate number)" android:defaultValue="" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="overlay_pos" android:title="Overlay position" android:entries="@array/pos_entries" android:entryValues="@array/pos_values" android:defaultValue="bottom" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Impact detection and start" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat android:key="impact_enabled" android:title="Lock clip on impact" android:defaultValue="true" app:iconSpaceReserved="false" />
+        <SeekBarPreference android:key="impact_x10" android:title="Impact sensitivity (g-force x10, lower = more sensitive)" android:defaultValue="25" app:min="10" android:max="80" app:showSeekBarValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat android:key="auto_start" android:title="Start recording when app opens" android:summary="Tip: use Tasker or Samsung Routines to open the app when the car Bluetooth connects." android:defaultValue="false" app:iconSpaceReserved="false" />
+        <ListPreference android:key="power_lost" android:title="When the charger disconnects (car turned off)" android:entries="@array/power_lost_entries" android:entryValues="@array/power_lost_values" android:defaultValue="keep" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Screen" app:iconSpaceReserved="false">
+        <ListPreference android:key="keep_screen" android:title="Keep screen on while recording and charging" android:entries="@array/keep_screen_entries" android:entryValues="@array/keep_screen_values" android:defaultValue="bright" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Parking mode" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat android:key="parking_continuous" android:title="Record continuously while parked (24/7)" android:summary="Both cameras keep recording in parking mode instead of waiting for a bump. Needs constant power and good cooling." android:defaultValue="false" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat android:key="parking_auto" android:title="Auto parking mode" android:summary="Enter parking mode when the car has not moved for a while; resume when it drives off (needs GPS)." android:defaultValue="false" app:iconSpaceReserved="false" />
+        <ListPreference android:key="parking_auto_min" android:title="Stationary time before parking mode" android:entries="@array/park_min_entries" android:entryValues="@array/park_min_values" android:defaultValue="10" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SeekBarPreference android:key="parking_x10" android:title="Parking bump sensitivity (g-force x10, lower = more sensitive)" android:defaultValue="3" app:min="1" android:max="20" app:showSeekBarValue="true" app:iconSpaceReserved="false" />
+        <ListPreference android:key="parking_record_sec" android:title="Record after a bump for" android:entries="@array/park_sec_entries" android:entryValues="@array/park_sec_values" android:defaultValue="30" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="camera_mode_entries"><item>Rear + front together (if phone supports it)</item><item>Rear only</item><item>Front only</item></string-array>
+    <string-array name="camera_mode_values"><item>both</item><item>back</item><item>front</item></string-array>
+
+    <string-array name="resolution_entries"><item>4K (single camera only)</item><item>1080p (single camera only)</item><item>720p</item><item>480p</item></string-array>
+    <string-array name="resolution_values"><item>UHD</item><item>FHD</item><item>HD</item><item>SD</item></string-array>
+
+    <string-array name="fps_entries"><item>30 fps</item><item>60 fps (single camera only)</item></string-array>
+    <string-array name="fps_values"><item>30</item><item>60</item></string-array>
+
+    <string-array name="bitrate_entries"><item>Auto</item><item>4 Mbps</item><item>8 Mbps</item><item>12 Mbps</item><item>20 Mbps</item><item>30 Mbps</item></string-array>
+    <string-array name="bitrate_values"><item>0</item><item>4</item><item>8</item><item>12</item><item>20</item><item>30</item></string-array>
+
+    <string-array name="storage_entries"><item>SD card first, internal memory as backup</item><item>Internal memory only</item><item>USB drive first, then SD card, then internal</item></string-array>
+    <string-array name="storage_values"><item>auto</item><item>internal</item><item>usb</item></string-array>
+
+    <string-array name="cap_entries"><item>10 GB</item><item>20 GB</item><item>32 GB</item><item>64 GB</item><item>128 GB</item><item>256 GB</item><item>400 GB</item><item>900 GB</item></string-array>
+    <string-array name="cap_values"><item>10</item><item>20</item><item>32</item><item>64</item><item>128</item><item>256</item><item>400</item><item>900</item></string-array>
+
+    <string-array name="segment_entries"><item>1 minute</item><item>2 minutes</item><item>3 minutes</item><item>5 minutes</item><item>10 minutes</item><item>15 minutes</item><item>20 minutes</item><item>30 minutes (single file)</item></string-array>
+    <string-array name="segment_values"><item>1</item><item>2</item><item>3</item><item>5</item><item>10</item><item>15</item><item>20</item><item>30</item></string-array>
+
+    <string-array name="after_clip_entries"><item>Start a new clip (keep recording)</item><item>Stop recording</item></string-array>
+    <string-array name="after_clip_values"><item>continue</item><item>stop</item></string-array>
+
+    <string-array name="unit_entries"><item>km/h</item><item>mph</item></string-array>
+    <string-array name="unit_values"><item>kmh</item><item>mph</item></string-array>
+
+    <string-array name="pos_entries"><item>Top</item><item>Bottom</item></string-array>
+    <string-array name="pos_values"><item>top</item><item>bottom</item></string-array>
+
+    <string-array name="park_min_entries"><item>5 minutes</item><item>10 minutes</item><item>15 minutes</item><item>30 minutes</item></string-array>
+    <string-array name="park_min_values"><item>5</item><item>10</item><item>15</item><item>30</item></string-array>
+
+    <string-array name="park_sec_entries"><item>15 seconds</item><item>30 seconds</item><item>1 minute</item><item>2 minutes</item></string-array>
+    <string-array name="park_sec_values"><item>15</item><item>30</item><item>60</item><item>120</item></string-array>
+    <string-array name="keep_screen_entries"><item>Off (screen can time out)</item><item>On, dimmed (less heat and battery)</item><item>On, normal brightness</item></string-array>
+    <string-array name="keep_screen_values"><item>off</item><item>dim</item><item>bright</item></string-array>
+    <string-array name="power_lost_entries"><item>Keep recording</item><item>Stop recording</item><item>Switch to parking mode</item></string-array>
+    <string-array name="power_lost_values"><item>keep</item><item>stop</item><item>parking</item></string-array>
+</resources>
